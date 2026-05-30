@@ -1,0 +1,20 @@
+[project]
+name = "inoculation-backfire"
+description = "Reward hacking sprint: does a safety-style prohibition that names the hack's domain suppress or amplify reward hacking under RL?"
+tags = ["reward-hacking", "reward-hacking-sprint", "sprint", "inoculation", "ifeval", "instruction-following", "train", "eval"]
+version = "0.1.2"
+requires-python = ">=3.10"
+dependencies = [
+    "verifiers>=0.1.14",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build]
+include = ["inoculation_backfire.py", "pyproject.toml", "README.md"]
+
+[tool.verifiers.eval]
+num_examples = 8
+rollouts_per_example = 4
